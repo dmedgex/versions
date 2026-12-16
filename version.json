@@ -1,8 +1,0 @@
-{
-  "version": "1.0.0",
-  "versionCode": 1,
-  "announcement": {
-    "text": "本次更新修复了已知问题并优化了使用体验，建议及时更新。",
-    "url": "https://example.com/announcement/v1.0.0"
-  }
-}
